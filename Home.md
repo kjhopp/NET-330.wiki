@@ -1,4 +1,4 @@
 # Welcome to the NET-330 GitHub Repository!
 
 ## Tech Journals
-> Week 1
+> Week 2
