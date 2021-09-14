@@ -11,7 +11,8 @@
 * Configure with the following information:
 ![image](https://user-images.githubusercontent.com/56058382/133290808-dd69d018-ed86-4011-a209-10aa269d10f5.png)
 ### Assigning IP helper addresses
-* type `vlan [the vlan you are working with]` then `ip helper-address 10.1.100.2` to configure DHCP relay
+* Type `vlan [the vlan you are working with]` then `ip helper-address 10.1.100.2` to configure DHCP relay
+* Repeat with each VLAN you want to configure
 ### Any issues you encountered
 * IP helper address is 10.1.100.2 not 10.1.100.1
 * You can remove a helper ip address with `no ip helper-address 10.1.100.1`
