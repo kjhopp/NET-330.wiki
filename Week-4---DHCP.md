@@ -9,9 +9,10 @@
 ## Configuring DNS
 
 ## Useful Pack Tracer Commands and Info
-* `interface vlan 1` `no shutdown`
-* `ip routing` `interface vlan {vlan number}` `ip address {default gateway} {subnet mask}`
-* `interface config FastEthernet0/{#-#}` `switchport access vlan {vlan number}`
+* `interface vlan 1` `no shutdown` -- use to make sure a vlan does not turn off
+* `ip routing` `interface vlan {vlan number}` `ip address {default gateway} {subnet mask}` -- to enable routing
+* `interface config FastEthernet0/{#-#}` `switchport access vlan {vlan number}` -- setting a vlan interface for multiple ports for a range of FastEthernet ports assigned to a vlan
+* `interface vlan {vlan number}` `no ip address` -- if you set a wrong IP address for the vlan use this command
 
 Include any notes on using Packet Tracer
 Identify any issues your ran into and how you resolved- including commands to review configuration and status
