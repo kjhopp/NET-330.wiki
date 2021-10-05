@@ -1,4 +1,4 @@
-# Welcome to the NET-330 - Network Design GitHub Repository!
+# NET-330 - Network Design
 
 ## Tech Journals
 * [Week 2](https://github.com/kjhopp/NET-330/wiki/Week-2-Tech-Journal)
