@@ -48,12 +48,23 @@
 `R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
 
 # Lab 5-2 NAT Configuration - PAT
-* **Set up Interface for Router1:**
+### **Set up Interface for Router1:**
 * `interface fastethernet 0/0` `ip address 192.168.0.1` `no shutdown`
 * `interface serial 0/0/0` `ip address 30.0.0.1` `255.255.255.0` `no shutdown`
 * `iprotue 0.0.0.0 0.0.0.0 30.0.0.2`
-* **Set up Interface for Router2:**
+
+### **Set up Interface for Router2:**
 * `interface FastEthernet 0/1` `ip address 30.0.0.2 255.0.0.0` `no shutdown`
-* **Define inside and outside of the PAT**
+
+### **Define inside and outside of the PAT**
 * `interface fastethernet 0/0` `ip nat inside`
 * `interface serial 0/0/0` `ip nat outside`
+
+### Pool Range
+* The name of the pool is test
+* Range is one IP: 30.0.0.120
+* The access list tells what IP addresses in the internal IPs can be used in the public IP pool
+* Overload allows 64,000 clients to use the IP address
+* `ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0` `access-list 1 permit 192.168.0.0 0.0.0.255` `ip nat inside source list 1 pool test overload`
+* Now PAT should work!
+* To test, the PCs can ping the server address 20.0.0.2
