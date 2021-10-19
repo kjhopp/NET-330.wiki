@@ -48,5 +48,12 @@
 `R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
 
 # Lab 5-2 NAT Configuration - PAT
-
-* Commands to configure PAT with explanation so you can do it in future!
+* **Set up Interface for Router1:**
+* `interface fastethernet 0/0` `ip address 192.168.0.1` `no shutdown`
+* `interface serial 0/0/0` `ip address 30.0.0.1` `255.255.255.0` `no shutdown`
+* `iprotue 0.0.0.0 0.0.0.0 30.0.0.2`
+* **Set up Interface for Router2:**
+* `interface FastEthernet 0/1` `ip address 30.0.0.2 255.0.0.0` `no shutdown`
+* **Define inside and outside of the PAT**
+* `interface fastethernet 0/0` `ip nat inside`
+* `interface serial 0/0/0` `ip nat outside`
