@@ -1,4 +1,5 @@
 # OSPF
+> OSPF or Open Shortest Path First is a routing protocol used on internet protocol networks and uses link state routing. When two routers speak OSPF to exchanges information about the routes they know about and the cost of them going that route compared to another route. 
 * First set interfaces
 * `interface Gigabit Ethernet ethernet_number`
 * `ip address`
